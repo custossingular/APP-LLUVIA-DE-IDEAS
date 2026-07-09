@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin
+
+# Esto evita el indexado, no es una medida de seguridad.
+# El panel lo protege el servidor, no este fichero.

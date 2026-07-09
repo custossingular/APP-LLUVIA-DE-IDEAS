@@ -1,0 +1,36 @@
+/* Tokens oficiales (§18.2). Espejo de tailwind.config.js para consumo directo en CSS. */
+:root {
+  --brand-primary: #ad998f;
+  --brand-primary-alpha-12: rgba(173, 153, 143, 0.12);
+  --brand-primary-alpha-08: rgba(173, 153, 143, 0.08);
+  --brand-primary-alpha-07: rgba(173, 153, 143, 0.07);
+
+  --neutral-white: #ffffff;
+  --neutral-canvas: #f9fafb;
+
+  --text-strong: #171717;
+  --text-default: #525252;
+  --text-medium: #404040;
+  --text-muted: #828282;
+
+  --line-soft: #ebebeb;
+  --border-soft: rgba(51, 51, 51, 0.08);
+  --divider-strong: rgba(5, 26, 46, 0.1);
+
+  --font-family-base: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 40px;
+  --spacing-3xl: 60px;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+}

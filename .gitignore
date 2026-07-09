@@ -1,0 +1,14 @@
+node_modules
+dist
+.vercel
+.DS_Store
+*.local
+
+# Secretos: nunca se commitean. Ni una vez. Ni "temporalmente".
+.env
+.env.*
+!.env.example
+
+# Documentación interna. Este repositorio es público: estos ficheros no salen de aquí.
+manual_marca_apps_empresa.md
+lanzar-web-nexvra*.md
